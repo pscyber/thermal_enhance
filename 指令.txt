@@ -1,0 +1,10 @@
+cd /home/ps/thermal_slam/thermal_enhance
+mkdir -p build && cd build
+cmake .. && make -j$(nproc)
+
+
+cd /home/ps/thermal_slam/thermal_enhance
+./build/thermal_enhance \
+  --times  /home/ps/thermal_slam/indoor2/times.txt \
+  --images /home/ps/thermal_slam/indoor2/cam0/data \
+  --output output

@@ -1,0 +1,11 @@
+# 编译产物
+build/
+build_clean/
+
+# 运行输出（1281 帧约 800 MB）
+output/
+preview.mp4
+
+# Python 缓存
+__pycache__/
+*.pyc
