@@ -352,3 +352,6 @@ thermal_enhance/
    image filter.* Infrared Physics & Technology 67 (2014) 138–147.
 3. C. Liu, X. Sui, Y. Liu, X. Kuang, G. Gu, Q. Chen. *FPN estimation based nonuniformity
    correction for infrared imaging system.* Infrared Physics & Technology 96 (2019) 22–29.
+4. J. Chen, P. Hou, H. Zhao, Z. Cao, J. Zhao. *EAMT-SLAM: Edge-Aided Monocular Thermal Sensor
+  SLAM in Low-Illumination Environments.* IEEE Sensors Journal, 24(20): 33371–33386, 2024.
+  DOI: [10.1109/JSEN.2024.3452557](https://doi.org/10.1109/JSEN.2024.3452557)
